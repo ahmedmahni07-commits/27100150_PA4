@@ -1,0 +1,11 @@
+# Install torch for your CUDA runtime first (Colab ships one). Pinned per the handout for cache editing:
+transformers==4.57.1
+huggingface_hub==0.36.2
+peft>=0.17,<0.23
+accelerate>=1.0
+datasets>=3,<5
+numpy
+scipy
+pandas
+matplotlib
+tokenizers
