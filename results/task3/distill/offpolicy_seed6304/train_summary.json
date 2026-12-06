@@ -1,0 +1,45 @@
+{
+  "method": "offpolicy",
+  "seed": 6304,
+  "updates": 136,
+  "skipped_updates": 2,
+  "scored_tokens": {
+    "math": 30000,
+    "short": 10000
+  },
+  "quota": {
+    "math": 30000,
+    "short": 10000
+  },
+  "trainable_params": 1081344,
+  "total_params_with_adapters": 495114112,
+  "cost_seconds": {
+    "teacher_generation_s": 139.00340676307678,
+    "teacher_scoring_and_student_update_s": 167.60319542884827,
+    "student_rollout_s": 0.0
+  },
+  "train_loop_wall_s": 168.06316614151,
+  "peak": {
+    "peak_allocated_MiB": 5104.7529296875,
+    "peak_reserved_MiB": 5592.0
+  },
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ]
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "schedule": "constant",
+    "tokens_per_update": 256,
+    "update_granularity": "whole responses; update after >=256 scored tokens"
+  }
+}

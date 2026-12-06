@@ -1,0 +1,532 @@
+{
+  "table": [
+    {
+      "method": "fp16",
+      "n": 180,
+      "acc": 1.0,
+      "acc_given_ref_correct": 1.0,
+      "gold_nll": 0.0009943961611902018,
+      "kl_from_fp16": 0.0,
+      "evidence_retained": null,
+      "fraction_of_fp16_bytes": 1.0,
+      "all_within_budget": true,
+      "mean_bytes": 112459867.02222222,
+      "K_rel_mse": NaN,
+      "V_rel_mse": NaN,
+      "compress_ms": 3.6412148111070213,
+      "decode_ms": 176.8511646277779,
+      "decode_ms_per_token": 29.475194104629654,
+      "decode_peak_MiB": 4356.748149956597,
+      "live_cache_bytes_total": 113597189.68888889
+    },
+    {
+      "method": "evict_sink_recent",
+      "n": 180,
+      "acc": 0.3333333333333333,
+      "acc_given_ref_correct": 0.3333333333333333,
+      "gold_nll": 1.8330654992245148,
+      "kl_from_fp16": 2.097291394128762,
+      "evidence_retained": 0.3333333333333333,
+      "fraction_of_fp16_bytes": 0.28668182054575325,
+      "all_within_budget": true,
+      "mean_bytes": 32199627.6,
+      "K_rel_mse": NaN,
+      "V_rel_mse": NaN,
+      "compress_ms": 8.413825566672509,
+      "decode_ms": 176.06356768889668,
+      "decode_ms_per_token": 29.258032504399434,
+      "decode_peak_MiB": 3272.3991319444444,
+      "live_cache_bytes_total": 33337428.133333333
+    },
+    {
+      "method": "evict_question",
+      "n": 180,
+      "acc": 0.9944444444444445,
+      "acc_given_ref_correct": 0.9944444444444445,
+      "gold_nll": 0.003688610535532967,
+      "kl_from_fp16": 0.0013289968731164158,
+      "evidence_retained": 0.9997942386831276,
+      "fraction_of_fp16_bytes": 0.28668182054575325,
+      "all_within_budget": true,
+      "mean_bytes": 32199627.6,
+      "K_rel_mse": NaN,
+      "V_rel_mse": NaN,
+      "compress_ms": 8.078346166675171,
+      "decode_ms": 175.47302641110667,
+      "decode_ms_per_token": 29.245504401851118,
+      "decode_peak_MiB": 3188.149858940972,
+      "live_cache_bytes_total": 33336950.266666666
+    },
+    {
+      "method": "int4_tokenwise",
+      "n": 180,
+      "acc": 0.0,
+      "acc_given_ref_correct": 0.0,
+      "gold_nll": 4.36022916369968,
+      "kl_from_fp16": 5.589107199509939,
+      "evidence_retained": null,
+      "fraction_of_fp16_bytes": 0.2869479513549166,
+      "all_within_budget": true,
+      "mean_bytes": 32226053.68888889,
+      "K_rel_mse": 0.021694914762299605,
+      "V_rel_mse": 0.009686736257201572,
+      "compress_ms": 1793.6536186666774,
+      "decode_ms": 283.3056510333228,
+      "decode_ms_per_token": 35.41320637916535,
+      "decode_peak_MiB": 3286.454779730903,
+      "live_cache_bytes_total": 32695318.755555555
+    },
+    {
+      "method": "int4_channelK_tokenV",
+      "n": 180,
+      "acc": 1.0,
+      "acc_given_ref_correct": 1.0,
+      "gold_nll": 0.0016496705960485592,
+      "kl_from_fp16": 0.0024425786721116714,
+      "evidence_retained": null,
+      "fraction_of_fp16_bytes": 0.2869479513549166,
+      "all_within_budget": true,
+      "mean_bytes": 32226053.68888889,
+      "K_rel_mse": 4.533429799253016e-05,
+      "V_rel_mse": 0.009686736257201572,
+      "compress_ms": 1854.7321206944396,
+      "decode_ms": 179.5566830555635,
+      "decode_ms_per_token": 29.926113842593914,
+      "decode_peak_MiB": 3363.525897894965,
+      "live_cache_bytes_total": 32616630.044444446
+    },
+    {
+      "method": "hybrid_q_int2",
+      "n": 180,
+      "acc": 0.9722222222222222,
+      "acc_given_ref_correct": 0.9722222222222222,
+      "gold_nll": 0.014924369180759338,
+      "kl_from_fp16": 0.015661866120828764,
+      "evidence_retained": 0.9938271604938271,
+      "fraction_of_fp16_bytes": 0.27808600692716373,
+      "all_within_budget": true,
+      "mean_bytes": 31175871.6,
+      "K_rel_mse": 0.0009935479443618765,
+      "V_rel_mse": 0.21379226714516594,
+      "compress_ms": 62.26778171667446,
+      "decode_ms": 173.97495948334205,
+      "decode_ms_per_token": 29.04263074537183,
+      "decode_peak_MiB": 3364.2911241319443,
+      "live_cache_bytes_total": 32312875.68888889
+    }
+  ],
+  "shared": {
+    "prefill_ms": 1005.520863999992,
+    "question_scoring_ms": 85.021066938897,
+    "prefill_peak_MiB": 4222.872802734375,
+    "mean_L_ctx": {
+      "2048": 2627.722222222222,
+      "4096": 5216.855555555556
+    }
+  },
+  "bootstrap": {
+    "evict_question - evict_sink_recent": {
+      "estimate": 66.11111111111111,
+      "ci95": [
+        59.43055555555554,
+        72.77777777777779
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    },
+    "int4_channelK_tokenV - int4_tokenwise": {
+      "estimate": 100.0,
+      "ci95": [
+        100.0,
+        100.0
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    },
+    "hybrid_q_int2 - evict_question": {
+      "estimate": -2.2222222222222254,
+      "ci95": [
+        -5.000000000000004,
+        0.01388888888881305
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    },
+    "hybrid_q_int2 - int4_channelK_tokenV": {
+      "estimate": -2.777777777777779,
+      "ci95": [
+        -5.555555555555558,
+        -0.5555555555555536
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    },
+    "evict_sink_recent - fp16": {
+      "estimate": -66.66666666666667,
+      "ci95": [
+        -73.33333333333334,
+        -60.0
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    },
+    "evict_question - fp16": {
+      "estimate": -0.5555555555555536,
+      "ci95": [
+        -1.6666666666666718,
+        0.0
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    },
+    "int4_tokenwise - fp16": {
+      "estimate": -100.0,
+      "ci95": [
+        -100.0,
+        -100.0
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    },
+    "int4_channelK_tokenV - fp16": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    },
+    "hybrid_q_int2 - fp16": {
+      "estimate": -2.777777777777779,
+      "ci95": [
+        -5.555555555555558,
+        -0.5555555555555536
+      ],
+      "n": 180,
+      "n_boot": 2000,
+      "unit": "percentage points of exact-match accuracy"
+    }
+  },
+  "breakdowns": {
+    "target_tokens": {
+      "2048": {
+        "fp16": {
+          "acc": 1.0,
+          "n": 90,
+          "evidence": null,
+          "kl": 0.0
+        },
+        "evict_sink_recent": {
+          "acc": 0.3333333333333333,
+          "n": 90,
+          "evidence": 0.3333333333333333,
+          "kl": 2.078652691416856
+        },
+        "evict_question": {
+          "acc": 0.9888888888888889,
+          "n": 90,
+          "evidence": 0.9995884773662551,
+          "kl": 0.0008751175568654111
+        },
+        "int4_tokenwise": {
+          "acc": 0.0,
+          "n": 90,
+          "evidence": null,
+          "kl": 5.631424432330661
+        },
+        "int4_channelK_tokenV": {
+          "acc": 1.0,
+          "n": 90,
+          "evidence": null,
+          "kl": 0.0015592948175051585
+        },
+        "hybrid_q_int2": {
+          "acc": 0.9666666666666667,
+          "n": 90,
+          "evidence": 0.9876543209876543,
+          "kl": 0.02511423803397419
+        }
+      },
+      "4096": {
+        "fp16": {
+          "acc": 1.0,
+          "n": 90,
+          "evidence": null,
+          "kl": 0.0
+        },
+        "evict_sink_recent": {
+          "acc": 0.3333333333333333,
+          "n": 90,
+          "evidence": 0.3333333333333333,
+          "kl": 2.115930096840667
+        },
+        "evict_question": {
+          "acc": 1.0,
+          "n": 90,
+          "evidence": 1.0,
+          "kl": 0.0017828761893674205
+        },
+        "int4_tokenwise": {
+          "acc": 0.0,
+          "n": 90,
+          "evidence": null,
+          "kl": 5.546789966689216
+        },
+        "int4_channelK_tokenV": {
+          "acc": 1.0,
+          "n": 90,
+          "evidence": null,
+          "kl": 0.0033258625267181844
+        },
+        "hybrid_q_int2": {
+          "acc": 0.9777777777777777,
+          "n": 90,
+          "evidence": 1.0,
+          "kl": 0.006209494207683343
+        }
+      }
+    },
+    "position": {
+      "end": {
+        "fp16": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0
+        },
+        "evict_sink_recent": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 0.016012041619008717
+        },
+        "evict_question": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 0.0013958272528725502
+        },
+        "int4_tokenwise": {
+          "acc": 0.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 5.507329185803731
+        },
+        "int4_channelK_tokenV": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0017164331101109079
+        },
+        "hybrid_q_int2": {
+          "acc": 0.9833333333333333,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 0.017163931402274103
+        }
+      },
+      "middle": {
+        "fp16": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0
+        },
+        "evict_sink_recent": {
+          "acc": 0.0,
+          "n": 60,
+          "evidence": 0.0,
+          "kl": 3.1556910572573544
+        },
+        "evict_question": {
+          "acc": 0.9833333333333333,
+          "n": 60,
+          "evidence": 0.9993827160493827,
+          "kl": 0.0025175305527833794
+        },
+        "int4_tokenwise": {
+          "acc": 0.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 5.4655522783597315
+        },
+        "int4_channelK_tokenV": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0042845539015009615
+        },
+        "hybrid_q_int2": {
+          "acc": 0.9333333333333333,
+          "n": 60,
+          "evidence": 0.9814814814814815,
+          "kl": 0.029520527938257147
+        }
+      },
+      "start": {
+        "fp16": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0
+        },
+        "evict_sink_recent": {
+          "acc": 0.0,
+          "n": 60,
+          "evidence": 0.0,
+          "kl": 3.120171083509922
+        },
+        "evict_question": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 7.363281369331768e-05
+        },
+        "int4_tokenwise": {
+          "acc": 0.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 5.794440134366353
+        },
+        "int4_channelK_tokenV": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0013267490047231452
+        },
+        "hybrid_q_int2": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 0.0003011390219550473
+        }
+      }
+    },
+    "distractors": {
+      "0": {
+        "fp16": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0
+        },
+        "evict_sink_recent": {
+          "acc": 0.3333333333333333,
+          "n": 60,
+          "evidence": 0.3333333333333333,
+          "kl": 1.7309822608086203
+        },
+        "evict_question": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 0.0001312491446090765
+        },
+        "int4_tokenwise": {
+          "acc": 0.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 5.513223036130269
+        },
+        "int4_channelK_tokenV": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0018765473338135052
+        },
+        "hybrid_q_int2": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 0.00025590500915010733
+        }
+      },
+      "2": {
+        "fp16": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0
+        },
+        "evict_sink_recent": {
+          "acc": 0.3333333333333333,
+          "n": 60,
+          "evidence": 0.3333333333333333,
+          "kl": 1.7283778567798436
+        },
+        "evict_question": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 0.002757316004021959
+        },
+        "int4_tokenwise": {
+          "acc": 0.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 5.4475821296374
+        },
+        "int4_channelK_tokenV": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.004088324650183495
+        },
+        "hybrid_q_int2": {
+          "acc": 0.9833333333333333,
+          "n": 60,
+          "evidence": 1.0,
+          "kl": 0.00917949247617192
+        }
+      },
+      "8": {
+        "fp16": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0
+        },
+        "evict_sink_recent": {
+          "acc": 0.3333333333333333,
+          "n": 60,
+          "evidence": 0.3333333333333333,
+          "kl": 2.832514064797821
+        },
+        "evict_question": {
+          "acc": 0.9833333333333333,
+          "n": 60,
+          "evidence": 0.9993827160493827,
+          "kl": 0.0010984254707182117
+        },
+        "int4_tokenwise": {
+          "acc": 0.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 5.806516432762146
+        },
+        "int4_channelK_tokenV": {
+          "acc": 1.0,
+          "n": 60,
+          "evidence": null,
+          "kl": 0.0013628640323380145
+        },
+        "hybrid_q_int2": {
+          "acc": 0.9333333333333333,
+          "n": 60,
+          "evidence": 0.9814814814814815,
+          "kl": 0.03755020087716427
+        }
+      }
+    }
+  },
+  "note": "cells have 10 prompts each: descriptive only"
+}

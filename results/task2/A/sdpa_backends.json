@@ -1,0 +1,31 @@
+[
+  {
+    "dtype": "torch.float32",
+    "first_supported_in_priority": "efficient",
+    "profiled_default": "efficient",
+    "profiled_kernels": [
+      "fmha_cutlassF_f32_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)"
+    ],
+    "per_backend": {
+      "flash": "unsupported: RuntimeError: No available kernel. Aborting execution.",
+      "efficient": "ok",
+      "cudnn": "unsupported: RuntimeError: No available kernel. Aborting execution.",
+      "math": "ok"
+    }
+  },
+  {
+    "dtype": "torch.float16",
+    "first_supported_in_priority": "flash",
+    "profiled_default": "flash",
+    "profiled_kernels": [
+      "void pytorch_flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<64, 64, 256, 4, false, false, cutlass::half_t, Flash_kernel_traits<64, 64, 256, 4, cutlass::half_t> >, true, false, false, true, true, false, true, false>(pytorch_flash::Flash_fwd_params)",
+      "void pytorch_flash::flash_fwd_splitkv_combine_kernel<Flash_fwd_kernel_traits<64, 64, 256, 4, false, false, cutlass::half_t, Flash_kernel_traits<64, 64, 256, 4, cutlass::half_t> >, 8, 2, true>(pytorch_flash::Flash_fwd_params)"
+    ],
+    "per_backend": {
+      "flash": "ok",
+      "efficient": "ok",
+      "cudnn": "ok",
+      "math": "ok"
+    }
+  }
+]

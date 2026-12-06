@@ -1,0 +1,590 @@
+[
+  {
+    "B": 1,
+    "L": 2048,
+    "layout": "int4_channelK_tokenV",
+    "bits": 4,
+    "serialized_bytes": 16515072,
+    "formula_bytes": 16515072,
+    "fp16_bytes": 58720256,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.028517218699971637,
+      "std": 0.004315689370278006,
+      "median": 0.026839292999966347,
+      "min": 0.025665434999609715,
+      "max": 0.039201658999900246
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.011775487200065982,
+      "std": 0.00040179640987346145,
+      "median": 0.01167810200013264,
+      "min": 0.011137697000322078,
+      "max": 0.012397654999858787
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.036840413999971136,
+      "std": 0.002026619361648477,
+      "median": 0.03612804899967159,
+      "min": 0.03507628800025486,
+      "max": 0.042172375000063766
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.050849466400086384,
+      "std": 0.005814140452430766,
+      "median": 0.04898591750020387,
+      "min": 0.04798613299999488,
+      "max": 0.06720809800026473
+    },
+    "peak_alloc_step_fp16_MiB": 3139.1142578125,
+    "peak_alloc_step_unpack_MiB": 3195.1142578125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 1,
+    "L": 2048,
+    "layout": "int4_tokenwise",
+    "bits": 4,
+    "serialized_bytes": 16515072,
+    "formula_bytes": 16515072,
+    "fp16_bytes": 58720256,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.02622525689998838,
+      "std": 0.0007775921699577081,
+      "median": 0.026179692000141586,
+      "min": 0.025183850999837887,
+      "max": 0.028119594000145298
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.011704118300076515,
+      "std": 0.0003364555740424054,
+      "median": 0.011747212000045693,
+      "min": 0.011186233999978867,
+      "max": 0.012203055000099994
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.03691438790006032,
+      "std": 0.0013906550843753572,
+      "median": 0.036284908500192614,
+      "min": 0.03598267300003499,
+      "max": 0.03985141000021031
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.048879244600038875,
+      "std": 0.000399270056912207,
+      "median": 0.048845768500086706,
+      "min": 0.048112539000157994,
+      "max": 0.04950644700011253
+    },
+    "peak_alloc_step_fp16_MiB": 3139.1142578125,
+    "peak_alloc_step_unpack_MiB": 3195.1142578125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 1,
+    "L": 2048,
+    "layout": "int2_channelK_tokenV",
+    "bits": 2,
+    "serialized_bytes": 9175040,
+    "formula_bytes": 9175040,
+    "fp16_bytes": 58720256,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.03082104810000601,
+      "std": 0.0014011301085425224,
+      "median": 0.030076827499897263,
+      "min": 0.029333446000237018,
+      "max": 0.03303405599990583
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.01399145199998202,
+      "std": 0.002372843277920318,
+      "median": 0.013188190499931807,
+      "min": 0.01292400100010127,
+      "max": 0.020702007999716443
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.03799146129995279,
+      "std": 0.0031386080281563915,
+      "median": 0.03628246699986448,
+      "min": 0.0356071719997999,
+      "max": 0.04356731899997612
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.06203621870004099,
+      "std": 0.01805810097810352,
+      "median": 0.050468502000057924,
+      "min": 0.04812673200012796,
+      "max": 0.09439762400006657
+    },
+    "peak_alloc_step_fp16_MiB": 3132.1142578125,
+    "peak_alloc_step_unpack_MiB": 3188.1142578125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 1,
+    "L": 4096,
+    "layout": "int4_channelK_tokenV",
+    "bits": 4,
+    "serialized_bytes": 33030144,
+    "formula_bytes": 33030144,
+    "fp16_bytes": 117440512,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.04801094299996293,
+      "std": 0.013333143858694493,
+      "median": 0.04289231600023413,
+      "min": 0.03543035199982114,
+      "max": 0.07640083399974174
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.016887395999992803,
+      "std": 0.0015818560769369269,
+      "median": 0.016109085500147557,
+      "min": 0.015590847000112262,
+      "max": 0.02038998799980618
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.04835648809994382,
+      "std": 0.005270953216052932,
+      "median": 0.04592641249996632,
+      "min": 0.04542375800019727,
+      "max": 0.06144440499974735
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.061284451300070944,
+      "std": 0.0013166496336911554,
+      "median": 0.06104324800003269,
+      "min": 0.06023711500029094,
+      "max": 0.06462577199999942
+    },
+    "peak_alloc_step_fp16_MiB": 3325.4111328125,
+    "peak_alloc_step_unpack_MiB": 3437.4111328125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 1,
+    "L": 4096,
+    "layout": "int4_tokenwise",
+    "bits": 4,
+    "serialized_bytes": 33030144,
+    "formula_bytes": 33030144,
+    "fp16_bytes": 117440512,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.04564349090010182,
+      "std": 0.009934259494934816,
+      "median": 0.041336432000207424,
+      "min": 0.03678574800005663,
+      "max": 0.0670318130000851
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.017188346400052977,
+      "std": 0.0011408653202772507,
+      "median": 0.01673366349996286,
+      "min": 0.01617293500021333,
+      "max": 0.020191756999793142
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.05014434500008065,
+      "std": 0.015583822717640042,
+      "median": 0.04504988650000996,
+      "min": 0.035301273000186484,
+      "max": 0.07638096400023642
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.04793100149991005,
+      "std": 0.0006333163893733518,
+      "median": 0.04795502999991186,
+      "min": 0.04687489099978848,
+      "max": 0.04870458899995356
+    },
+    "peak_alloc_step_fp16_MiB": 3325.4111328125,
+    "peak_alloc_step_unpack_MiB": 3437.4111328125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 1,
+    "L": 4096,
+    "layout": "int2_channelK_tokenV",
+    "bits": 2,
+    "serialized_bytes": 18350080,
+    "formula_bytes": 18350080,
+    "fp16_bytes": 117440512,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.03539412260001882,
+      "std": 0.001709615336911056,
+      "median": 0.03467051949996858,
+      "min": 0.03443755699981921,
+      "max": 0.040020852999987255
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.013039861199968073,
+      "std": 0.0013344845420067077,
+      "median": 0.012509184000009554,
+      "min": 0.012392523000016809,
+      "max": 0.016701033000117604
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.039160855000000085,
+      "std": 0.005887042636055828,
+      "median": 0.036820250500113616,
+      "min": 0.03575287700004992,
+      "max": 0.05420952099984788
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.052037069899915876,
+      "std": 0.004452079371718037,
+      "median": 0.050428043999772854,
+      "min": 0.04892926200000147,
+      "max": 0.06410080800014839
+    },
+    "peak_alloc_step_fp16_MiB": 3311.4111328125,
+    "peak_alloc_step_unpack_MiB": 3423.4111328125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 8,
+    "L": 2048,
+    "layout": "int4_channelK_tokenV",
+    "bits": 4,
+    "serialized_bytes": 132120576,
+    "formula_bytes": 132120576,
+    "fp16_bytes": 469762048,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.13268616139989717,
+      "std": 6.644654771770982e-05,
+      "median": 0.13266725199991924,
+      "min": 0.1326158399997439,
+      "max": 0.13279649899959622
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.05068849710000904,
+      "std": 5.8246221573976456e-05,
+      "median": 0.05067255849985486,
+      "min": 0.05061631499984287,
+      "max": 0.0507790879996719
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.04205140620001657,
+      "std": 0.003581392779810088,
+      "median": 0.04050766299997122,
+      "min": 0.04007481000007829,
+      "max": 0.05147730699991371
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.09410971160004919,
+      "std": 0.0002773257787826431,
+      "median": 0.09407780900005491,
+      "min": 0.0937891110002056,
+      "max": 0.09458069899983457
+    },
+    "peak_alloc_step_fp16_MiB": 4445.220703125,
+    "peak_alloc_step_unpack_MiB": 4893.220703125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 8,
+    "L": 2048,
+    "layout": "int4_tokenwise",
+    "bits": 4,
+    "serialized_bytes": 132120576,
+    "formula_bytes": 132120576,
+    "fp16_bytes": 469762048,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.12786641640004745,
+      "std": 5.6583053429376216e-05,
+      "median": 0.12787046300013571,
+      "min": 0.12776105500006452,
+      "max": 0.12795297899992875
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.0506717287000356,
+      "std": 3.0498887843788172e-05,
+      "median": 0.050660434000064924,
+      "min": 0.05064021899988802,
+      "max": 0.050713766000171745
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.04954338500001541,
+      "std": 0.0028800090651805135,
+      "median": 0.047633117500026856,
+      "min": 0.047064271999715857,
+      "max": 0.054038877000039065
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.09068224969987568,
+      "std": 0.0002872612391202751,
+      "median": 0.09053970649983967,
+      "min": 0.09032559500019488,
+      "max": 0.09114336599986927
+    },
+    "peak_alloc_step_fp16_MiB": 4445.220703125,
+    "peak_alloc_step_unpack_MiB": 4893.220703125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 8,
+    "L": 2048,
+    "layout": "int2_channelK_tokenV",
+    "bits": 2,
+    "serialized_bytes": 73400320,
+    "formula_bytes": 73400320,
+    "fp16_bytes": 469762048,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.12965363940002134,
+      "std": 7.691029798360733e-05,
+      "median": 0.12963033050004924,
+      "min": 0.12955772299983437,
+      "max": 0.12983163099988815
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.04845424110008025,
+      "std": 1.839335583281486e-05,
+      "median": 0.04844916399997601,
+      "min": 0.048426141000163625,
+      "max": 0.048480559999916295
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.04043447279996144,
+      "std": 0.00014776722372485124,
+      "median": 0.04046473500011416,
+      "min": 0.04003794999971433,
+      "max": 0.04060563099983483
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.09179539839997233,
+      "std": 0.0002522023327137782,
+      "median": 0.09169298400001935,
+      "min": 0.09156613699997251,
+      "max": 0.09231305699995573
+    },
+    "peak_alloc_step_fp16_MiB": 4389.220703125,
+    "peak_alloc_step_unpack_MiB": 4837.220703125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 8,
+    "L": 4096,
+    "layout": "int4_channelK_tokenV",
+    "bits": 4,
+    "serialized_bytes": 264241152,
+    "formula_bytes": 264241152,
+    "fp16_bytes": 939524096,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.26173021449999395,
+      "std": 0.00017487220745043648,
+      "median": 0.26170891949982433,
+      "min": 0.2614018809999834,
+      "max": 0.26203022599975156
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.09949103619997005,
+      "std": 9.36765383217339e-05,
+      "median": 0.09947174899980382,
+      "min": 0.09938534999992044,
+      "max": 0.0997105090000332
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.06615866330007521,
+      "std": 0.0010599551572745174,
+      "median": 0.06596488250011134,
+      "min": 0.06427525100025377,
+      "max": 0.0675446440000087
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.17384327539998595,
+      "std": 0.0012420802931636342,
+      "median": 0.17407430049979666,
+      "min": 0.17162615400002323,
+      "max": 0.1755734289999964
+    },
+    "peak_alloc_step_fp16_MiB": 5935.595703125,
+    "peak_alloc_step_unpack_MiB": 6831.595703125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 8,
+    "L": 4096,
+    "layout": "int4_tokenwise",
+    "bits": 4,
+    "serialized_bytes": 264241152,
+    "formula_bytes": 264241152,
+    "fp16_bytes": 939524096,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.2518613565999658,
+      "std": 0.0001010118100596872,
+      "median": 0.2518680985001538,
+      "min": 0.25168013799975597,
+      "max": 0.25202231699995536
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.09922613380003895,
+      "std": 6.061542773763406e-05,
+      "median": 0.09921320950002155,
+      "min": 0.0991790069997478,
+      "max": 0.09938909899983628
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.06614429309997831,
+      "std": 0.0010505472426103257,
+      "median": 0.06607717950009828,
+      "min": 0.06481435500018051,
+      "max": 0.06767180699989694
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.1648460542999146,
+      "std": 0.0009306763562640503,
+      "median": 0.16443291599989607,
+      "min": 0.16377397199994448,
+      "max": 0.16640028999972856
+    },
+    "peak_alloc_step_fp16_MiB": 5935.595703125,
+    "peak_alloc_step_unpack_MiB": 6831.595703125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  },
+  {
+    "B": 8,
+    "L": 4096,
+    "layout": "int2_channelK_tokenV",
+    "bits": 2,
+    "serialized_bytes": 146800640,
+    "formula_bytes": 146800640,
+    "fp16_bytes": 939524096,
+    "encode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.25757234610009616,
+      "std": 0.0003787438789820893,
+      "median": 0.25748784250004064,
+      "min": 0.25697983199961527,
+      "max": 0.2582264809998378
+    },
+    "decode": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.09490279180013203,
+      "std": 8.469076398330608e-05,
+      "median": 0.09487776200012377,
+      "min": 0.09478806100014481,
+      "max": 0.09503892900011124
+    },
+    "roundtrip_max_abs": 0.0,
+    "decode_step_fp16": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.06755251680001492,
+      "std": 0.0012740015033286612,
+      "median": 0.06806179649993283,
+      "min": 0.06510501399998248,
+      "max": 0.06869149699969057
+    },
+    "decode_step_with_unpack": {
+      "unit": "s",
+      "n": 10,
+      "mean": 0.17053325099996072,
+      "std": 0.001089693663871831,
+      "median": 0.1699752819999958,
+      "min": 0.16954683200037834,
+      "max": 0.17224817000033
+    },
+    "peak_alloc_step_fp16_MiB": 5823.595703125,
+    "peak_alloc_step_unpack_MiB": 6719.595703125,
+    "note": "decode_step_* include building the DynamicCache copy (clone or unpacked) each rep"
+  }
+]

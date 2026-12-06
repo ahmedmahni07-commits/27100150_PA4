@@ -1,0 +1,98 @@
+[
+  {
+    "test": "future_perturbation",
+    "impl": "dense",
+    "max_change_before_128": 0.0,
+    "changed_after": 420.0030822753906
+  },
+  {
+    "test": "extreme_scores_x30",
+    "impl": "dense",
+    "dtype": "torch.float32",
+    "finite": true,
+    "max_abs_err_vs_fp32": 0.0
+  },
+  {
+    "test": "extreme_scores_x30",
+    "impl": "dense",
+    "dtype": "torch.float16",
+    "finite": true,
+    "max_abs_err_vs_fp32": 0.05710005760192871
+  },
+  {
+    "test": "future_perturbation",
+    "impl": "tiled",
+    "max_change_before_128": 0.0,
+    "changed_after": 391.8511962890625
+  },
+  {
+    "test": "extreme_scores_x30",
+    "impl": "tiled",
+    "dtype": "torch.float32",
+    "finite": true,
+    "max_abs_err_vs_fp32": 9.5367431640625e-07
+  },
+  {
+    "test": "extreme_scores_x30",
+    "impl": "tiled",
+    "dtype": "torch.float16",
+    "finite": true,
+    "max_abs_err_vs_fp32": 0.0009760856628417969
+  },
+  {
+    "test": "future_perturbation",
+    "impl": "sdpa",
+    "max_change_before_128": 0.0,
+    "changed_after": 421.91693115234375
+  },
+  {
+    "test": "extreme_scores_x30",
+    "impl": "sdpa",
+    "dtype": "torch.float32",
+    "finite": true,
+    "max_abs_err_vs_fp32": 4.079937934875488e-05
+  },
+  {
+    "test": "extreme_scores_x30",
+    "impl": "sdpa",
+    "dtype": "torch.float16",
+    "finite": true,
+    "max_abs_err_vs_fp32": 0.0012590885162353516
+  },
+  {
+    "test": "tile_sizes",
+    "q_tile": 32,
+    "k_tile": 32,
+    "max_abs_err": 5.364418029785156e-07
+  },
+  {
+    "test": "tile_sizes",
+    "q_tile": 64,
+    "k_tile": 128,
+    "max_abs_err": 6.556510925292969e-07
+  },
+  {
+    "test": "tile_sizes",
+    "q_tile": 128,
+    "k_tile": 64,
+    "max_abs_err": 4.76837158203125e-07
+  },
+  {
+    "test": "tile_sizes",
+    "q_tile": 256,
+    "k_tile": 256,
+    "max_abs_err": 7.152557373046875e-07
+  },
+  {
+    "test": "tile_sizes",
+    "q_tile": 512,
+    "k_tile": 512,
+    "max_abs_err": 7.152557373046875e-07
+  },
+  {
+    "test": "tile_sizes",
+    "q_tile": 100,
+    "k_tile": 37,
+    "max_abs_err": 5.364418029785156e-07
+  }
+]

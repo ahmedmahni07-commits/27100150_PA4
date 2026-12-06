@@ -1,0 +1,42 @@
+[
+  {
+    "bits": 2,
+    "shape": [
+      1536,
+      8960
+    ],
+    "packed_bytes": 3763200,
+    "formula_bytes": 3763200,
+    "roundtrip_ok": true
+  },
+  {
+    "bits": 3,
+    "shape": [
+      1536,
+      8960
+    ],
+    "packed_bytes": 5483520,
+    "formula_bytes": 5483520,
+    "roundtrip_ok": true
+  },
+  {
+    "bits": 4,
+    "shape": [
+      1536,
+      8960
+    ],
+    "packed_bytes": 7203840,
+    "formula_bytes": 7203840,
+    "roundtrip_ok": true
+  },
+  {
+    "bits": 8,
+    "shape": [
+      1536,
+      8960
+    ],
+    "packed_bytes": 14085120,
+    "formula_bytes": 14085120,
+    "roundtrip_ok": true
+  }
+]

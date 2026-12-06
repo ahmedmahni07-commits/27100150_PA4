@@ -1,0 +1,467 @@
+{
+  "correct": [
+    {
+      "residual": "exact",
+      "gamma": 1,
+      "n": 100000,
+      "chi2": 18.712043099054508,
+      "p_value": 0.8483543548670923,
+      "dof": 26,
+      "min_expected": 900.0000263974066,
+      "rejected_p_lt_0_01": false,
+      "table": [
+        {
+          "seq": "000",
+          "exact_prob": 0.18000001430511503,
+          "empirical_prob": 0.18037
+        },
+        {
+          "seq": "001",
+          "exact_prob": 0.07500000298023224,
+          "empirical_prob": 0.07462
+        },
+        {
+          "seq": "002",
+          "exact_prob": 0.04500000357627876,
+          "empirical_prob": 0.04456
+        },
+        {
+          "seq": "010",
+          "exact_prob": 0.02500000037252903,
+          "empirical_prob": 0.0247
+        },
+        {
+          "seq": "011",
+          "exact_prob": 0.0625,
+          "empirical_prob": 0.06232
+        },
+        {
+          "seq": "012",
+          "exact_prob": 0.03750000149011612,
+          "empirical_prob": 0.03725
+        },
+        {
+          "seq": "020",
+          "exact_prob": 0.02250000178813938,
+          "empirical_prob": 0.02219
+        },
+        {
+          "seq": "021",
+          "exact_prob": 0.02250000178813938,
+          "empirical_prob": 0.02273
+        },
+        {
+          "seq": "022",
+          "exact_prob": 0.03000000163912775,
+          "empirical_prob": 0.03063
+        },
+        {
+          "seq": "100",
+          "exact_prob": 0.03600000339746485,
+          "empirical_prob": 0.03612
+        },
+        {
+          "seq": "101",
+          "exact_prob": 0.015000000819563875,
+          "empirical_prob": 0.01423
+        },
+        {
+          "seq": "102",
+          "exact_prob": 0.009000000849366212,
+          "empirical_prob": 0.00895
+        },
+        {
+          "seq": "110",
+          "exact_prob": 0.03000000163912775,
+          "empirical_prob": 0.03005
+        },
+        {
+          "seq": "111",
+          "exact_prob": 0.07500000298023224,
+          "empirical_prob": 0.07607
+        },
+        {
+          "seq": "112",
+          "exact_prob": 0.04500000357627876,
+          "empirical_prob": 0.0443
+        },
+        {
+          "seq": "120",
+          "exact_prob": 0.027000003218650946,
+          "empirical_prob": 0.02647
+        },
+        {
+          "seq": "121",
+          "exact_prob": 0.027000003218650946,
+          "empirical_prob": 0.02708
+        },
+        {
+          "seq": "122",
+          "exact_prob": 0.03600000339746485,
+          "empirical_prob": 0.03637
+        },
+        {
+          "seq": "200",
+          "exact_prob": 0.03600000339746485,
+          "empirical_prob": 0.03544
+        },
+        {
+          "seq": "201",
+          "exact_prob": 0.015000000819563875,
+          "empirical_prob": 0.01523
+        },
+        {
+          "seq": "202",
+          "exact_prob": 0.009000000849366212,
+          "empirical_prob": 0.00887
+        },
+        {
+          "seq": "210",
+          "exact_prob": 0.012000000834465044,
+          "empirical_prob": 0.01197
+        },
+        {
+          "seq": "211",
+          "exact_prob": 0.03000000163912775,
+          "empirical_prob": 0.03048
+        },
+        {
+          "seq": "212",
+          "exact_prob": 0.018000001698732424,
+          "empirical_prob": 0.01771
+        },
+        {
+          "seq": "220",
+          "exact_prob": 0.02400000166893009,
+          "empirical_prob": 0.02493
+        },
+        {
+          "seq": "221",
+          "exact_prob": 0.02400000166893009,
+          "empirical_prob": 0.0245
+        },
+        {
+          "seq": "222",
+          "exact_prob": 0.032000001430511495,
+          "empirical_prob": 0.03186
+        }
+      ],
+      "round_stats": {
+        "rounds": 212004,
+        "one_token_rounds": 82092,
+        "full_accept_rounds": 87996,
+        "rejections": 41916
+      }
+    },
+    {
+      "residual": "exact",
+      "gamma": 2,
+      "n": 100000,
+      "chi2": 33.39264423895885,
+      "p_value": 0.15100915475134025,
+      "dof": 26,
+      "min_expected": 900.0000263974066,
+      "rejected_p_lt_0_01": false,
+      "table": [
+        {
+          "seq": "000",
+          "exact_prob": 0.18000001430511503,
+          "empirical_prob": 0.17771
+        },
+        {
+          "seq": "001",
+          "exact_prob": 0.07500000298023224,
+          "empirical_prob": 0.07373
+        },
+        {
+          "seq": "002",
+          "exact_prob": 0.04500000357627876,
+          "empirical_prob": 0.04486
+        },
+        {
+          "seq": "010",
+          "exact_prob": 0.02500000037252903,
+          "empirical_prob": 0.02563
+        },
+        {
+          "seq": "011",
+          "exact_prob": 0.0625,
+          "empirical_prob": 0.0619
+        },
+        {
+          "seq": "012",
+          "exact_prob": 0.03750000149011612,
+          "empirical_prob": 0.03769
+        },
+        {
+          "seq": "020",
+          "exact_prob": 0.02250000178813938,
+          "empirical_prob": 0.02383
+        },
+        {
+          "seq": "021",
+          "exact_prob": 0.02250000178813938,
+          "empirical_prob": 0.02233
+        },
+        {
+          "seq": "022",
+          "exact_prob": 0.03000000163912775,
+          "empirical_prob": 0.03023
+        },
+        {
+          "seq": "100",
+          "exact_prob": 0.03600000339746485,
+          "empirical_prob": 0.03608
+        },
+        {
+          "seq": "101",
+          "exact_prob": 0.015000000819563875,
+          "empirical_prob": 0.01512
+        },
+        {
+          "seq": "102",
+          "exact_prob": 0.009000000849366212,
+          "empirical_prob": 0.00869
+        },
+        {
+          "seq": "110",
+          "exact_prob": 0.03000000163912775,
+          "empirical_prob": 0.02956
+        },
+        {
+          "seq": "111",
+          "exact_prob": 0.07500000298023224,
+          "empirical_prob": 0.07601
+        },
+        {
+          "seq": "112",
+          "exact_prob": 0.04500000357627876,
+          "empirical_prob": 0.04532
+        },
+        {
+          "seq": "120",
+          "exact_prob": 0.027000003218650946,
+          "empirical_prob": 0.02593
+        },
+        {
+          "seq": "121",
+          "exact_prob": 0.027000003218650946,
+          "empirical_prob": 0.02737
+        },
+        {
+          "seq": "122",
+          "exact_prob": 0.03600000339746485,
+          "empirical_prob": 0.03676
+        },
+        {
+          "seq": "200",
+          "exact_prob": 0.03600000339746485,
+          "empirical_prob": 0.03634
+        },
+        {
+          "seq": "201",
+          "exact_prob": 0.015000000819563875,
+          "empirical_prob": 0.01536
+        },
+        {
+          "seq": "202",
+          "exact_prob": 0.009000000849366212,
+          "empirical_prob": 0.00891
+        },
+        {
+          "seq": "210",
+          "exact_prob": 0.012000000834465044,
+          "empirical_prob": 0.01269
+        },
+        {
+          "seq": "211",
+          "exact_prob": 0.03000000163912775,
+          "empirical_prob": 0.02928
+        },
+        {
+          "seq": "212",
+          "exact_prob": 0.018000001698732424,
+          "empirical_prob": 0.01826
+        },
+        {
+          "seq": "220",
+          "exact_prob": 0.02400000166893009,
+          "empirical_prob": 0.02419
+        },
+        {
+          "seq": "221",
+          "exact_prob": 0.02400000166893009,
+          "empirical_prob": 0.02383
+        },
+        {
+          "seq": "222",
+          "exact_prob": 0.032000001430511495,
+          "empirical_prob": 0.03239
+        }
+      ],
+      "round_stats": {
+        "rounds": 164794,
+        "one_token_rounds": 34903,
+        "full_accept_rounds": 65097,
+        "rejections": 64794
+      }
+    }
+  ],
+  "negative_control": {
+    "residual": "p",
+    "gamma": 2,
+    "n": 100000,
+    "chi2": 17574.337874351386,
+    "p_value": 0.0,
+    "dof": 26,
+    "min_expected": 900.0000263974066,
+    "rejected_p_lt_0_01": true,
+    "table": [
+      {
+        "seq": "000",
+        "exact_prob": 0.18000001430511503,
+        "empirical_prob": 0.09129
+      },
+      {
+        "seq": "001",
+        "exact_prob": 0.07500000298023224,
+        "empirical_prob": 0.03788
+      },
+      {
+        "seq": "002",
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.02312
+      },
+      {
+        "seq": "010",
+        "exact_prob": 0.02500000037252903,
+        "empirical_prob": 0.02522
+      },
+      {
+        "seq": "011",
+        "exact_prob": 0.0625,
+        "empirical_prob": 0.06114
+      },
+      {
+        "seq": "012",
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03635
+      },
+      {
+        "seq": "020",
+        "exact_prob": 0.02250000178813938,
+        "empirical_prob": 0.02241
+      },
+      {
+        "seq": "021",
+        "exact_prob": 0.02250000178813938,
+        "empirical_prob": 0.0225
+      },
+      {
+        "seq": "022",
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.02909
+      },
+      {
+        "seq": "100",
+        "exact_prob": 0.03600000339746485,
+        "empirical_prob": 0.05952
+      },
+      {
+        "seq": "101",
+        "exact_prob": 0.015000000819563875,
+        "empirical_prob": 0.02582
+      },
+      {
+        "seq": "102",
+        "exact_prob": 0.009000000849366212,
+        "empirical_prob": 0.01454
+      },
+      {
+        "seq": "110",
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.02685
+      },
+      {
+        "seq": "111",
+        "exact_prob": 0.07500000298023224,
+        "empirical_prob": 0.06907
+      },
+      {
+        "seq": "112",
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04158
+      },
+      {
+        "seq": "120",
+        "exact_prob": 0.027000003218650946,
+        "empirical_prob": 0.0451
+      },
+      {
+        "seq": "121",
+        "exact_prob": 0.027000003218650946,
+        "empirical_prob": 0.04598
+      },
+      {
+        "seq": "122",
+        "exact_prob": 0.03600000339746485,
+        "empirical_prob": 0.06124
+      },
+      {
+        "seq": "200",
+        "exact_prob": 0.03600000339746485,
+        "empirical_prob": 0.03834
+      },
+      {
+        "seq": "201",
+        "exact_prob": 0.015000000819563875,
+        "empirical_prob": 0.01581
+      },
+      {
+        "seq": "202",
+        "exact_prob": 0.009000000849366212,
+        "empirical_prob": 0.00923
+      },
+      {
+        "seq": "210",
+        "exact_prob": 0.012000000834465044,
+        "empirical_prob": 0.02064
+      },
+      {
+        "seq": "211",
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.05026
+      },
+      {
+        "seq": "212",
+        "exact_prob": 0.018000001698732424,
+        "empirical_prob": 0.03039
+      },
+      {
+        "seq": "220",
+        "exact_prob": 0.02400000166893009,
+        "empirical_prob": 0.02928
+      },
+      {
+        "seq": "221",
+        "exact_prob": 0.02400000166893009,
+        "empirical_prob": 0.02848
+      },
+      {
+        "seq": "222",
+        "exact_prob": 0.032000001430511495,
+        "empirical_prob": 0.03887
+      }
+    ],
+    "round_stats": {
+      "rounds": 163430,
+      "one_token_rounds": 33401,
+      "full_accept_rounds": 66599,
+      "rejections": 63430
+    }
+  },
+  "unit": {
+    "identical_full_accept": true,
+    "disjoint_reject_first": true
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "max_abs_logit_diff": 0.140625,
+  "merge_seconds": 0.04056286811828613,
+  "argmax_agree": 1.0
+}
